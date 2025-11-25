@@ -1,0 +1,10 @@
+{
+  "gemini_api_key": "YOUR_GEMINI_API_KEY",
+  "archive_path": "./twitter-archive.zip",
+  "criteria": {
+    "forbidden_words": ["crypto", "NFT", "hustlegrindset"],
+    "professional_check": true,
+    "tone": "respectful and thoughtful",
+    "exclude_politics": true
+  }
+}
